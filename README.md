@@ -1,9 +1,7 @@
 # Home Assistant integration for Lite Voice Terminal
 
-### Disclaimer: версия в процессе разработки, текущее состояние "ура, иногда что-то работает"
-
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
-[![Donate](https://img.shields.io/badge/donate-Yandex-orange.svg)](https://money.yandex.ru/to/)
+# Проект закрыт. 
+### В современных реалиях постоянно прогрессирующих LLM и харнесов ценность этого проекта в полученном опыте и опробованных идеях. Исходники остаются здесь как исторический памятник и объект ностальгии :)
 
 ![Lite Voice Terminal](https://github.com/mosave/LVTerminal/)
 
